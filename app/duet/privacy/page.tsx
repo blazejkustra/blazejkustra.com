@@ -17,7 +17,7 @@ The app has no accounts, analytics, advertising or tracking.
 
 ## Downloads
 
-On first use, Duet downloads its voice models, about 510 MB, from [Hugging Face](https://huggingface.co/privacy) at fixed versions and checks every file before using it. These are plain file downloads: the app sends nothing about you or your conversations. Like any download, the request reaches Hugging Face with your IP address and standard connection details.
+On first use, Duet downloads its voice models, about 372 MB, from [Hugging Face](https://huggingface.co/privacy) at fixed versions and checks every file before using it. These are plain file downloads: the app sends nothing about you or your conversations. Like any download, the request reaches Hugging Face with your IP address and standard connection details.
 
 Apple's on-device speech recognition and translation languages are downloaded by iOS from Apple and are covered by [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
@@ -34,7 +34,6 @@ Once these downloads are done, Duet works without a connection, including in air
 ## Permissions
 
 - **Microphone**, to hear you after you tap the microphone button.
-- **Speech recognition**, to turn your speech into text on the device.
 
 Duet does not use your location, contacts, photos or camera.
 

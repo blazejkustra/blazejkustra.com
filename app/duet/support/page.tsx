@@ -15,7 +15,7 @@ Duet turns your iPhone into an interpreter for two people sitting face to face. 
 
 ## Getting started
 
-- The first launch downloads about 510 MB of voice models. Use Wi-Fi.
+- The first launch downloads about 372 MB of voice models. Use Wi-Fi.
 - iOS then asks to download each translation language. Allow them so every pair works offline.
 - Allow the microphone when asked. When Duet says it is ready, it works offline, including in airplane mode.
 - Each person taps their own language the first time. Duet remembers the pair.
@@ -38,7 +38,7 @@ Duet turns your iPhone into an interpreter for two people sitting face to face. 
 
 ## Credits
 
-Voices by [Reverb-TTS](https://github.com/software-mansion-labs/Reverb-TTS) from Software Mansion, with weights under CC BY-NC 4.0. Built with Higgs Materials licensed from Boson AI USA, Inc. Speech recognition and translation by Apple, on device.
+Voices by [Reverb-TTS](https://github.com/software-mansion-labs/Reverb-TTS) from Software Mansion, with weights under CC BY-NC 4.0. Built with Higgs Materials licensed from Boson AI USA, Inc. Built with Meta Llama 3. Speech recognition and translation by Apple, on device.
 
 ## Contact
 
