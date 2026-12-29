@@ -5,12 +5,13 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "wrangler dev",
+    "lint": "eslint",
+    "predev": "node scripts/prebuild.mjs",
+    "prebuild": "node scripts/prebuild.mjs",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "@neondatabase/serverless": "1.1.0",
-    "@vercel/analytics": "2.0.1",
     "gray-matter": "4.0.3",
     "next": "16.2.11",
     "react": "19.2.4",
@@ -20,13 +21,16 @@
     "remark-gfm": "4.0.1"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "5.20261225.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.11",
+    "sharp": "0.34.5",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "4.177.0"
   }
 }

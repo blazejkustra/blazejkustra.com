@@ -3,6 +3,8 @@ import { getAllPosts } from "@/lib/posts";
 
 const BASE = "https://blazejkustra.com";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
 
