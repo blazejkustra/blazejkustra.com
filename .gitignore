@@ -33,6 +33,15 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# cloudflare
+.wrangler
+.dev.vars*
+
+# written by scripts/prebuild.mjs
+/public/optimized/
+/worker/slugs.json
+/worker/video-sizes.json
+
 # vercel
 .vercel
 
